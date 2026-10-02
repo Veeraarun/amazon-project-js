@@ -1,64 +1,81 @@
-# Amazon Project  
+# Amazon Project — JavaScript E-Commerce Practice 🛒
 
-This is an **exercise project** from the [supersimpleDev](https://www.youtube.com/@supersimpledev) YouTube channel. It was created as part of the learning process for JavaScript.  
+A learning-focused e-commerce interface inspired by Amazon and built while following the **SuperSimpleDev JavaScript course**. The project uses vanilla JavaScript to render products, manage a cart, process checkout interactions, display orders, and provide order tracking UI.
 
----
+> This is an educational project and is not affiliated with or endorsed by Amazon.
 
-## 🌟 Overview  
+## ✨ Features
 
-The project simulates a simplified version of an e-commerce website, including features like:  
-- Displaying a list of products.  
-- Adding products to the cart.  
-- Viewing the checkout page.  
-- Tracking orders.  
+- Dynamic product rendering from JavaScript data.
+- Product ratings, prices, images, and quantity selection.
+- Add products to a shopping cart.
+- Cart quantity updates.
+- Checkout page.
+- Orders page.
+- Order tracking page.
+- Responsive layout.
+- Separate shared, page-specific, and component-style CSS files.
+- Browser-side JavaScript modules/data files for products and cart state.
 
----
+## 🛠️ Tech Stack
 
-## 🛠️ Technologies Used  
+- HTML5
+- CSS3
+- JavaScript (Vanilla)
+- Google Fonts (Roboto)
 
-- **HTML**: Provided by the course author.  
-- **CSS**: Provided by the course author.  
-- **JavaScript**: Written by me to implement the dynamic functionality of the project.  
+## 📁 Project Structure
 
----
+```text
+amazon-project-js/
+├── amazon.html          # Product listing page
+├── checkout.html        # Cart / checkout interface
+├── orders.html          # Orders interface
+├── tracking.html        # Order tracking interface
+├── data/
+│   ├── cart.js          # Cart state
+│   └── products.js      # Product data
+├── scripts/
+│   ├── amazon.js        # Product rendering and cart interaction
+│   └── ...              # Checkout/orders/tracking logic
+├── styles/
+│   ├── shared/          # Shared styles
+│   └── pages/           # Page-specific styles
+├── images/              # Product and UI assets
+└── README.md
+```
 
-## ✨ Features  
+## 🚀 Run Locally
 
-- Dynamically renders product data on the homepage using JavaScript.  
-- Allows users to select product quantities and add items to the cart.  
-- Includes responsive design for better usability on different screen sizes.  
+This project does not require a build step.
 
----
+```bash
+git clone https://github.com/Veeraarun/amazon-project-js.git
+cd amazon-project-js
+```
 
-## 🎯 Learning Goals  
+Open `amazon.html` in a browser or use a local static server.
 
-This project was designed to help me:  
-- Understand how to manipulate the DOM using JavaScript.  
-- Work with arrays and objects to dynamically generate content.  
-- Learn the basics of event handling in JavaScript.  
+## 🧠 What I Practiced
 
----
+- DOM manipulation
+- Arrays and objects
+- Template literals
+- Event listeners
+- Data-driven UI rendering
+- Cart state management
+- Page-to-page navigation
+- Responsive CSS
+- Organizing a larger vanilla JavaScript project
 
-## 📸 Screenshots  
+## 📚 Credits
 
-![Homepage Screenshot](path/to/homepage-screenshot.png)  
-*The homepage displaying a list of products.*  
+The project was created as part of the JavaScript learning material by **SuperSimpleDev**. The JavaScript functionality was implemented as part of the learning process.
 
-![Cart Screenshot](path/to/cart-screenshot.png)  
-*The cart page showing selected items.*  
+## 📌 Status
 
----
+Educational project — primarily intended for learning and portfolio practice.
 
-## 🌐 Live Demo  
+## 👤 Author
 
-Check out the live version of the project on **GitHub Pages**: [Amazon Project Live Demo](https://yourusername.github.io/amazon-project/)  
-
----
-
-## 🙏 Acknowledgments  
-
-Special thanks to **supersimpleDev** for providing the HTML and CSS for this project and for creating such an engaging and educational course.  
-
----
-
-> **Note**: This project is for educational purposes only.  
+**Veeraarun V** — [GitHub](https://github.com/Veeraarun)
